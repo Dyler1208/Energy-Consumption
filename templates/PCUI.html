@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Energy Prediction</title>
+</head>
+<body style="text-align:center;">
+
+    <h2>Energy Consumption Prediction</h2>
+
+    <form action="/predict" method="post">
+
+        <h3>Basic Inputs</h3>
+
+        Temperature: <input type="text" name="Temperature"><br><br>
+        Humidity: <input type="text" name="Humidity"><br><br>
+        SquareFootage: <input type="text" name="SquareFootage"><br><br>
+        Occupancy: <input type="text" name="Occupancy"><br><br>
+        RenewableEnergy: <input type="text" name="RenewableEnergy"><br><br>
+
+        <h3>Time Features</h3>
+
+        Hour: <input type="text" name="hour"><br><br>
+        Day: <input type="text" name="day"><br><br>
+        Month: <input type="text" name="month"><br><br>
+
+        <input type="submit" value="Predict">
+
+    </form>
+
+    <h2>{{ prediction_text }}</h2>
+
+</body>
+</html>
